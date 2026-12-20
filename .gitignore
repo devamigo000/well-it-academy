@@ -1,0 +1,19 @@
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies and builds
+node_modules/
+dist/
+build/
+*.log
